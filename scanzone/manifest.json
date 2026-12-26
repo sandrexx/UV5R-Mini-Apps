@@ -1,0 +1,11 @@
+{
+  "name": "SCAN ZONE",
+  "title": "Scan Zone",
+  "version": "1.0",
+  "author": "@sandrexx",
+  "category": "Listen",
+  "description": "Tick one or more zones and it scans all their channels. It stops on a signal, stays there, and PTT answers on that channel. # goes on. Keeps a list of who was heard. Make your zones on the web page first.",
+  "needs": "SYS_FEATURE_INPUT",
+  "source": "scanzone.c",
+  "picture": "scanzone.png"
+}

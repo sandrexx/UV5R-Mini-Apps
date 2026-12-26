@@ -1,0 +1,11 @@
+{
+  "name": "FM STATIONS",
+  "title": "FM Stations",
+  "version": "1.0",
+  "author": "@sandrexx",
+  "category": "Listen",
+  "description": "Finds the FM broadcast stations and keeps them in a list with their names. Names come from the station (RDS) or are typed by hand. Star your favourites, type a frequency, delete the ones you don't want.",
+  "needs": "SYS_FEATURE_INPUT",
+  "source": "fmstations.c",
+  "picture": "fmstations.png"
+}
