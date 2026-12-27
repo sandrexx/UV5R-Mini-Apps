@@ -1,0 +1,11 @@
+{
+  "name": "SAT TALK",
+  "title": "Sat Talk",
+  "version": "1.0",
+  "author": "@sandrexx",
+  "category": "Listen",
+  "description": "Talk through the FM amateur satellites. Type your locator and the time: the radio works out the passes itself, corrects the Doppler, and shows where to point and the orbit on a map. PTT works even before the pass. SO-50, SO-131, AO-123, RS95S, ISS, PO-101, AO-91. Licence needed to transmit.",
+  "needs": "SYS_FEATURE_INPUT",
+  "source": "sattalk.c",
+  "picture": "sattalk.png"
+}
