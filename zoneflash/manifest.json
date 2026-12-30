@@ -1,0 +1,11 @@
+{
+  "name": "ZONEFLASH",
+  "title": "ZoneFlash",
+  "version": "1.0",
+  "author": "@sandrexx",
+  "category": "Tools",
+  "description": "Your zones as colored tiles: press a number and see that zone's channels with name and frequency. The radio follows the cursor, so you hear each channel as you scroll, and PTT talks on it with its own shift and tone while the app stays open. MENU stays on the channel, EXIT puts everything back. Nine color sets on the # key. Make your zones on the web page first (Tools, then Zones).",
+  "needs": "SYS_FEATURE_ZONE",
+  "source": "zoneflash.c",
+  "picture": "zoneflash.png"
+}

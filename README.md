@@ -1,6 +1,6 @@
 # UV-5R Mini apps by sandrexx
 
-Three apps for the Baofeng UV-5R Mini with the [Open UV-5R Mini](https://github.com/MegaTheLEGEND/Open-UV5R-Mini) firmware.
+Four apps for the Baofeng UV-5R Mini with the [Open UV-5R Mini](https://github.com/MegaTheLEGEND/Open-UV5R-Mini) firmware.
 
 **[Add these apps to the web page](https://megathelegend.github.io/Open-UV5R-Mini/remote.html?add=sandrexx/UV5R-Mini-Apps)**, then press Install on the one you want.
 
@@ -56,7 +56,54 @@ Talk through the FM amateur satellites, from anywhere. Type your locator (once) 
 
 **The orbits are inside the app and get old.** After 35 days it says OLD ORBITS: install the newest version from here.
 
+## ZONEFLASH
+
+Opens your zones in one step: pick a zone from the colored tiles, see its channels with name and frequency, listen and talk right there.
+
+![ZoneFlash: zones, channels, a signal, talking, and the color sets](zoneflash/screens.png)
+
+### Before you start
+
+1. Make your zones on the web page: **Tools**, then **Zones**, and write them to the radio.
+2. Install ZONEFLASH.
+3. Optional, for opening it with one key: on the radio go to **MENU, SYSTEM, BUTTON MAP, = PRESS** and choose **ZONEFLASH**. Now a short press of the side key `=` opens it. Holding `=` keeps its own job (monitor, unless you changed it).
+
+### How it works
+
+1. **Zones.** The app always opens here. Each tile shows the zone's number, how many channels it has and the first 9 letters of its name. The zone in use is already highlighted. Press its number, or choose with UP / DOWN and press MENU. There are 8 zones a page; go on with DOWN to see the others.
+2. **Channels.** Nine a page, with the full name and the receive frequency. The top bar shows the zone's full name and where you are (4/48). If you were already on a channel of this zone, the cursor starts there.
+3. **Listen.** The radio follows the cursor: move with UP / DOWN and you hear that channel at once. The row turns green while there is a signal.
+4. **Talk.** Press PTT and you transmit on the highlighted channel, with its own shift, tone and power. The app stays open. A red bar shows the frequency you are really transmitting on, so on a repeater you see the input. If the radio may not transmit there, a yellow bar says why.
+5. **Stay or go back.** MENU closes the app and leaves the radio on that channel, in that zone: UP / DOWN on the main screen then move inside the zone. EXIT goes back to the zones and puts the radio back on the channel or frequency it had before.
+
+It works on the selected side, shown at the top right (SIDE A or SIDE B). If that side was on a frequency (VFO), choosing a channel with MENU switches it to channels, and V/M brings your frequency back.
+
+### Keys
+
+| Key | Zones | Channels |
+| --- | --- | --- |
+| 1 - 9, 0 | open that zone (0 is zone 10) | |
+| UP / DOWN | choose | choose, and listen to it |
+| MENU | open the zone | stay on this channel and close the app |
+| * | | next page |
+| # | next color set | next color set |
+| PTT | talks on the channel or frequency you had before | talks on the highlighted channel |
+| EXIT or = | quit | back to the zones, everything as before |
+
+### Colors
+
+Press `#` to go through nine color sets: Meadow, Fire, Neon, Italy, Sea, Gold, Daylight, Candy, Army. The name shows at the bottom and the radio remembers your choice. Italy, Daylight and Candy have a light background.
+
+### Good to know about ZONEFLASH
+
+- It only reads your zones and channels. It never changes them.
+- Look at the highlighted row before you press PTT: that is where you transmit.
+- Dual watch waits while the app is open.
+- "NO ZONES" means there are none in the radio yet: make them on the web page.
+
 ## Good to know
+
+- ZONEFLASH was made and checked in the emulator with system 1.0.28.
 
 - Made for system version d0be929 or newer. If the page says a function is missing, update the radio first.
 - SAT TALK is a big app (over 16 KB): it needs a system with the 48 KB app slot, such as d0be929.
